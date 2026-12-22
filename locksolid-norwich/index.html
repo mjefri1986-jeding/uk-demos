@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LockSolid Locksmiths | Norwich &amp; Norfolk</title>
+  <meta name="description" content="Fast, reliable local response day or night. Home lockouts, uPVC &amp; patio door repairs, auto car locksmith, garage doors, and safes — direct local locksmith, great upfront prices." />
+  <style>
+    :root {
+      --accent: #10b981;
+      --accent-dark: #059669;
+      --hero-bg: #0b151e;
+      --hero-bg2: #162636;
+      --ink: #0f172a;
+      --muted: #475569;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      color: var(--ink);
+      background: #ffffff;
+      line-height: 1.55;
+      padding-bottom: 72px;
+    }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+    /* Demo Notice Bar */
+    .demo-bar {
+      background: #1e293b;
+      color: #e2e8f0;
+      font-size: 12.5px;
+      text-align: center;
+      padding: 8px 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .demo-bar strong { color: var(--accent); }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 12px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 19px;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.3px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-dot {
+      width: 12px; height: 12px; border-radius: 3px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .nav-links { display: none; gap: 22px; }
+    .nav-links a {
+      text-decoration: none; color: var(--muted); font-weight: 600; font-size: 14.5px;
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent); color: #04110b;
+      font-weight: 800; font-size: 14px;
+      padding: 10px 16px; border-radius: 10px; text-decoration: none;
+      white-space: nowrap;
+    }
+    .nav-cta:hover { background: var(--accent-dark); color: #ffffff; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--hero-bg) 0%, var(--hero-bg2) 100%);
+      color: #ffffff;
+      padding: 52px 0 58px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #f8fafc;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: clamp(29px, 4.8vw, 46px);
+      line-height: 1.12;
+      margin: 0 0 16px 0;
+      font-weight: 900;
+      letter-spacing: -0.7px;
+    }
+    .hero p.lead {
+      font-size: 16.5px;
+      color: #cbd5e1;
+      margin: 0 0 24px 0;
+      max-width: 580px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #06130e;
+      font-weight: 800;
+      font-size: 15.5px;
+      padding: 14px 22px;
+      border-radius: 12px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary:hover { background: var(--accent-dark); color: #ffffff; }
+    .btn-wa {
+      background: #25D366;
+      color: #052e16;
+      font-weight: 800;
+      font-size: 15.5px;
+      padding: 14px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-wa:hover { filter: brightness(0.95); }
+    .sub-phone {
+      display: inline-block;
+      margin-top: 4px;
+      color: #94a3b8;
+      font-size: 13.5px;
+      text-decoration: none;
+    }
+    .sub-phone:hover { color: #ffffff; }
+
+    /* Hero Quote Card */
+    .quote-box {
+      background: #ffffff;
+      color: var(--ink);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 22px 45px rgba(0,0,0,0.28);
+    }
+    .quote-box h2 {
+      margin: 0 0 6px 0;
+      font-size: 20px;
+      font-weight: 800;
+    }
+    .quote-box .q-sub {
+      margin: 0 0 16px 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .field { margin-bottom: 12px; }
+    .field label {
+      display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 4px; color: #334155;
+    }
+    .field input, .field textarea {
+      width: 100%; padding: 11px 12px; border: 1.5px solid #cbd5e1; border-radius: 9px;
+      font-size: 14.5px; font-family: inherit;
+    }
+    .field input:focus, .field textarea:focus {
+      outline: none; border-color: var(--accent);
+    }
+    .form-note { font-size: 12px; color: #64748b; margin-top: 8px; text-align: center; }
+
+    /* Trust Strip */
+    .trust-strip {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+    }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+    }
+    .trust-item {
+      font-size: 14px; font-weight: 700; color: #1e293b;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .check {
+      width: 22px; height: 22px; border-radius: 50%;
+      background: var(--accent); color: #04110b;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 13px; flex-shrink: 0;
+    }
+
+    /* Sections */
+    section { padding: 56px 0; }
+    section.alt { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-eyebrow {
+      font-size: 12px; font-weight: 800; letter-spacing: 1.2px;
+      text-transform: uppercase; color: var(--accent-dark); margin-bottom: 6px;
+    }
+    .sec-title {
+      font-size: clamp(24px, 3.2vw, 33px);
+      font-weight: 900; margin: 0 0 10px 0; letter-spacing: -0.4px;
+    }
+    .sec-sub { color: var(--muted); max-width: 640px; margin: 0 0 28px 0; }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .card-num {
+      font-size: 12px; font-weight: 800; color: var(--accent-dark);
+      margin-bottom: 8px;
+    }
+    .card h3 { margin: 0 0 8px 0; font-size: 17.5px; font-weight: 800; }
+    .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 18px;
+    }
+    .review-card {
+      margin: 0; background: #ffffff; border: 1px solid var(--border);
+      border-radius: 14px; padding: 22px;
+    }
+    .stars { color: #f59e0b; font-size: 17px; letter-spacing: 2px; margin-bottom: 10px; }
+    .review-card p { margin: 0 0 12px 0; color: #1e293b; font-size: 14.5px; }
+    .review-card footer { font-size: 13px; font-weight: 700; color: #64748b; }
+
+    /* Areas */
+    .areas-wrap { display: flex; flex-wrap: wrap; gap: 10px; }
+    .area-pill {
+      background: #ffffff; border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 600; color: #1e293b;
+    }
+
+    /* Footer */
+    footer.site-footer {
+      background: var(--hero-bg);
+      color: #cbd5e1;
+      padding: 40px 0;
+    }
+    .footer-flex {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: center;
+    }
+    .footer-flex a { color: #ffffff; font-weight: 700; text-decoration: none; }
+
+    /* Sticky Mobile Action Bar */
+    .mobile-sticky {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: #0f172a; padding: 10px 14px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+      box-shadow: 0 -6px 20px rgba(0,0,0,0.22);
+    }
+    .mobile-sticky a {
+      text-align: center; padding: 12px 10px; border-radius: 10px;
+      font-weight: 800; font-size: 14.5px; text-decoration: none;
+    }
+    .ms-call { background: var(--accent); color: #04110b; }
+    .ms-wa { background: #25D366; color: #052e16; }
+
+    @media (min-width: 860px) {
+      body { padding-bottom: 0; }
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.2fr 0.85fr; }
+      .mobile-sticky { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="demo-bar">
+    <strong>Redesign Concept Preview</strong> — Mobile-first speed demo prepared exclusively for <strong>LockSolid Locksmiths</strong> (Norwich &amp; Norfolk)
+  </div>
+
+  <header>
+    <div class="container nav-wrap">
+      <a class="brand" href="#"><span class="brand-dot"></span>LockSolid Locksmiths</a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#areas">Areas Covered</a>
+        <a href="#quote">Free Quote</a>
+      </nav>
+      <a class="nav-cta" href="tel:+447891365247">Call 07891 365 247</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">24/7 Emergency Locksmiths • Norwich &amp; Norfolk</span>
+          <h1>24-Hour Emergency Locksmith in Norwich &amp; Norfolk.</h1>
+          <p class="lead">Fast, reliable local response day or night. Home lockouts, uPVC &amp; patio door repairs, auto car locksmith, garage doors, and safes — direct local locksmith, great upfront prices.</p>
+          <div class="cta-row">
+            <a class="btn-primary" href="tel:+447891365247">&#128222; Call 07891 365 247</a>
+            <a class="btn-wa" href="https://wa.me/447891365247?text=Hi%20LockSolid%20Norwich,%20I%20need%20help%20with%20a%20lock%2Femergency%20in%20Norfolk:" target="_blank" rel="noopener">&#128172; WhatsApp Quick Quote</a>
+          </div>
+          <a class="sub-phone" href="tel:+441603291135">Landline: 01603 291135</a>
+        </div>
+
+        <div class="quote-box" id="quote">
+          <h2>Request a Fast Free Quote</h2>
+          <p class="q-sub">No call-centres &mdash; goes straight to our local team in Norwich &amp; Norfolk.</p>
+          <form onsubmit="return sendQuote(event)">
+            <div class="field">
+              <label for="q_name">Your Name</label>
+              <input id="q_name" type="text" required placeholder="e.g. Sarah Jones" />
+            </div>
+            <div class="field">
+              <label for="q_phone">Phone or Postcode</label>
+              <input id="q_phone" type="text" required placeholder="e.g. 07xxx xxxxxx / Postcode" />
+            </div>
+            <div class="field">
+              <label for="q_job">How Can We Help?</label>
+              <textarea id="q_job" rows="2" required placeholder="e.g. Back uPVC patio door jammed / need lock change in NR3"></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">Send Quote Request &rarr;</button>
+            <div class="form-note">Direct email: help@locksmith-norwich.co.uk &bull; Fast local response</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item"><span class="check">&#10003;</span> True 24/7 Emergency Response</div>
+<div class="trust-item"><span class="check">&#10003;</span> Domestic &amp; Auto Car Locksmith</div>
+<div class="trust-item"><span class="check">&#10003;</span> Direct Local Norwich Team</div>
+<div class="trust-item"><span class="check">&#10003;</span> Upfront, Transparent Pricing</div>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="container">
+        <div class="sec-eyebrow">What We Do</div>
+        <h2 class="sec-title">Trusted Local Services in Norwich &amp; Norfolk</h2>
+        <p class="sec-sub">Clear, upfront local pricing with zero franchise markups. Tap below to call or send a photo on WhatsApp for an instant estimate.</p>
+        <div class="cards-grid">
+          <article class="card">
+          <div class="card-num">01</div>
+          <h3>24hr Emergency Lockouts</h3>
+          <p>Locked out of your house or lost keys at any hour? Rapid arrival across Norwich and Norfolk with non-destructive entry.</p>
+        </article>
+<article class="card">
+          <div class="card-num">02</div>
+          <h3>uPVC &amp; Patio Door Locks</h3>
+          <p>Expert repair and replacement of jammed uPVC multipoint locks, sliding patio mechanisms, hinges, and misaligned doors.</p>
+        </article>
+<article class="card">
+          <div class="card-num">03</div>
+          <h3>Auto &amp; Car Locksmith</h3>
+          <p>Keys locked inside your vehicle or snapped in the door? Fast roadside vehicle entry across Norwich.</p>
+        </article>
+<article class="card">
+          <div class="card-num">04</div>
+          <h3>Safe Opening &amp; Repairs</h3>
+          <p>Professional domestic and commercial safe opening, lock servicing, and code resets.</p>
+        </article>
+<article class="card">
+          <div class="card-num">05</div>
+          <h3>Garage Door Locksmiths</h3>
+          <p>Opening, repairing, and upgrading up-and-over and roller garage door locks for stronger home security.</p>
+        </article>
+<article class="card">
+          <div class="card-num">06</div>
+          <h3>New Home Lock Changes</h3>
+          <p>Full cylinder and mortice lock replacement so you know exactly who holds keys to your property.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="alt">
+      <div class="container">
+        <div class="sec-eyebrow">Local Reputation</div>
+        <h2 class="sec-title">Loved by Homeowners Across Norwich &amp; Norfolk</h2>
+        <p class="sec-sub">Consistent 5-star feedback for punctuality, tidy work, and honest local pricing.</p>
+        <div class="reviews-grid">
+          <blockquote class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Locked out at 10pm on a rainy evening. Spoke straight to a local locksmith who arrived in under 30 minutes and got us in cleanly.&rdquo;</p>
+          <footer>&mdash; James R. — Norwich</footer>
+        </blockquote>
+<blockquote class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Fixed our jammed patio door without needing a whole new door frame. Friendly, fast, and much cheaper than national firms.&rdquo;</p>
+          <footer>&mdash; Karen B. — Wymondham</footer>
+        </blockquote>
+<blockquote class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Used LockSolid for both a car lockout and changing our front door cylinder. Top-class local service.&rdquo;</p>
+          <footer>&mdash; Tom L. — Sprowston</footer>
+        </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="areas">
+      <div class="container">
+        <div class="sec-eyebrow">Coverage</div>
+        <h2 class="sec-title">Areas We Cover Around Norwich &amp; Norfolk</h2>
+        <p class="sec-sub">Fast local dispatch across Norwich &amp; Norfolk and surrounding towns. Not sure if we cover your postcode? Give us a quick ring.</p>
+        <div class="areas-wrap">
+          <span class="area-pill">Norwich</span>
+<span class="area-pill">Sprowston</span>
+<span class="area-pill">Thorpe St Andrew</span>
+<span class="area-pill">Costessey</span>
+<span class="area-pill">Wymondham</span>
+<span class="area-pill">Taverham</span>
+<span class="area-pill">Cringleford</span>
+<span class="area-pill">Wroxham</span>
+<span class="area-pill">Dereham</span>
+<span class="area-pill">Aylsham</span>
+<span class="area-pill">Brundall</span>
+<span class="area-pill">Norfolk</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div>
+        <strong style="color:#fff; font-size:17px;">LockSolid Locksmiths</strong><br/>
+        <span>Serving Norwich &amp; Norfolk &bull; &copy; 2026 LockSolid Locksmiths</span>
+      </div>
+      <div>
+        <a href="tel:+447891365247">07891 365 247</a> &nbsp;|&nbsp;
+        <a href="mailto:help@locksmith-norwich.co.uk">help@locksmith-norwich.co.uk</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky">
+    <a class="ms-call" href="tel:+447891365247">&#128222; Call Now</a>
+    <a class="ms-wa" href="https://wa.me/447891365247?text=Hi%20LockSolid%20Norwich,%20I%20need%20help%20with%20a%20lock%2Femergency%20in%20Norfolk:" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+  </div>
+
+  <script>
+    function sendQuote(e) {
+      e.preventDefault();
+      var n = document.getElementById('q_name').value.trim();
+      var p = document.getElementById('q_phone').value.trim();
+      var j = document.getElementById('q_job').value.trim();
+      var msg = "Quote Request for LockSolid Locksmiths\nName: " + n + "\nPhone/Postcode: " + p + "\nDetails: " + j;
+      window.open("https://wa.me/447891365247?text=" + encodeURIComponent(msg), "_blank");
+      return false;
+    }
+  </script>
+</body>
+</html>
